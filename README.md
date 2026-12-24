@@ -228,3 +228,11 @@ Nguồn: bảng GoodAIList của Chip Huyen, cập nhật hàng ngày.
 ## 43. Text-to-CAD — AI viết code Python sinh mô hình 3D, mạch in và bản vẽ kỹ thuật
 - Repo: https://github.com/earthtojake/text-to-cad
 - Công dụng: Plugin + skills + MCP server (MIT) cho Claude Code/Cursor/Copilot/VS Code: biến câu lệnh thành mô hình cơ khí viết bằng Python (build123d/OpenCASCADE), xuất STEP/STL/3MF/GLB, vẽ PCB KiCad có kiểm ERC/DRC, phân tích ứng suất bằng CalculiX, xuất bản vẽ PDF và chuẩn bị file in 3D hoặc cắt laser.
+
+## 44. ApkStart — chạy app Android trên Windows như app native
+- Repo: https://github.com/RoutineMiku/apkstart
+- Công dụng: Công cụ mã nguồn mở (MIT) cho Windows 10/11 x64: nhấp đúp file APK là tự cài và tạo icon Desktop + Start Menu, mỗi app chạy trong một cửa sổ riêng có thể tìm bằng Windows Search, chia sẻ file hai chiều với Windows qua thư mục ApkStartShared. Bên dưới vẫn dùng runtime Android tự host (Android Emulator + ảnh hệ thống Android 14), không phải app Windows native — bản cài đặt đầy đủ khoảng 1,3 GB.
+
+## 45. OpenBar — app biểu đồ native thay TradingView, Pine Script và backtest
+- Repo: https://github.com/margbug01/OpenBar
+- Công dụng: App desktop mã nguồn mở (MIT, Go) cho Windows/macOS/Linux để xem biểu đồ crypto, forex, futures và cổ phiếu mà không cần đăng nhập hay API key: 41 layout đa khung, 38 indicator/strategy có sẵn, Pine Script v5/v6 kèm backtest, Bar Replay với paper trading, cảnh báo giá chạy nền, watchlist screener và cầu nối đọc dữ liệu từ MetaTrader 5 trên cùng máy. Dữ liệu một số thị trường qua nguồn công khai nên có độ trễ; khóa API sàn nếu nhập được lưu trên máy ở dạng plaintext nên chỉ nên dùng chart/paper.
